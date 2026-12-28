@@ -1,22 +1,118 @@
-Manual Testing OpenCart WebApp
-This project is dedicated to manual testing of the OpenCart web application. It includes test cases, test plans, and documentation to guide manual testers in evaluating the functionality and usability of OpenCart.
+# Manual Testing — OpenCart Web Application
 
-Features:
-A comprehensive set of manual test cases.
-Test plans and documentation for organized testing.
-Instructions for performing manual tests on OpenCart.
-Getting Started:
-Clone this repository.
-Review the provided test cases and test plans.
-Follow the documented steps to execute manual tests on OpenCart.
-Project Structure:
-File Name	Description
-FRS(OpenCart).pdf	This PDF likely contains the Functional Requirements Specification (FRS) document for OpenCart, outlining the functional and non-functional requirements of the software.
-TestPlan(OpenCart).pdf	This PDF is likely a Test Plan document for OpenCart, providing an overview of the testing strategy, objectives, scope, and schedule for testing the software.
-TestScenarios(OpenCart).xlsx	This Excel file likely contains test scenarios for OpenCart, which describe various situations and conditions that need to be tested to ensure the software functions correctly.
-TestCases(OpenCart).xlsx	This Excel file probably contains a set of test cases specifically related to web registration functionality in OpenCart. It likely includes detailed steps, expected results, and test data.
-TestExecutions(OpenCart).xlsx	This Excel file probably contains a set of test executions specifically related to web registration functionality in OpenCart. It likely includes detailed steps, test data, expected results, actual results, priority, test results, and comments.
-RTM(Opencart).xlsx	This Excel file probably contains the Requirement Traceability Matrix document related to web registration functionality in OpenCart. It likely includes requirement ID, requirement description, test scenario ID and description, test cases, test result, defect ID, and also the summary report.
-BugReport(OpenCart).xlsx	This Excel file is likely used for tracking and documenting software bugs and issues found during testing. It may include details such as bug descriptions, severity, status, and steps to reproduce.
-Contributions:
-Contributions are welcome! Feel free to submit issues, enhancements, or suggestions to improve the manual testing process for OpenCart. Happy Manual Testing! 🚀
+<div align="center">
+
+**A complete manual QA documentation set for the OpenCart frontend**
+
+[![OpenCart](https://img.shields.io/badge/Application-OpenCart-2B78E4?style=for-the-badge&logo=opencart&logoColor=white)](https://www.opencart.com/)
+[![Testing](https://img.shields.io/badge/Type-Manual_QA-16A34A?style=for-the-badge)](#test-coverage)
+[![Excel](https://img.shields.io/badge/Artifacts-Excel_%26_PDF-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](#repository-contents)
+
+</div>
+
+## 🎯 Project Overview
+
+This repository documents the manual testing effort for the **OpenCart web application frontend**. It brings requirements, test scenarios, test cases, execution evidence, traceability, and defects into one organized QA package.
+
+The project covers account management and the core shopping journey, including registration, login, search, product comparison, cart and checkout, account maintenance, and support features.
+
+## 📊 Test Coverage
+
+| Area | Details |
+| :--- | :--- |
+| Test scenarios | **31 scenario groups** |
+| Executed test records | **256** |
+| Execution status | **194 Passed · 20 Failed · 42 Blocked** |
+| Documented defects | **20 bug records** |
+| Testing type | Functional, UI, validation, negative and end-to-end testing |
+
+> Coverage results are captured in the workbook artifacts and may change as the application or test data is updated.
+
+### Functional areas
+
+- Registration and login
+- Logout and password recovery
+- Search and product comparison
+- Product display and add-to-cart
+- Wishlist and shopping cart
+- Home page and checkout
+- Account, address book and order history
+- Password, newsletter and contact forms
+- Currencies and other storefront features
+
+## 🗂️ Repository Contents
+
+| Document | Purpose |
+| :--- | :--- |
+| [`FRS(OpenCart).pdf`](FRS(OpenCart).pdf) | Functional requirements specification |
+| [`Test Plan (OpenCart).pdf`](Test%20Plan%20(OpenCart).pdf) | Testing scope, strategy, approach and objectives |
+| [`OpenCart-Test Scenarios.xlsx`](OpenCart-Test%20Scenarios.xlsx) | High-level test scenario inventory |
+| [`Test cases (Open Cart ).xlsx`](Test%20cases%20(Open%20Cart%20).xlsx) | Detailed test cases, steps, test data and expected results |
+| [`Test Execution (Open Cart ).xlsx`](Test%20Execution%20(Open%20Cart%20).xlsx) | Executed results, actual results and execution status |
+| [`RTM (Opencart).xlsx`](RTM%20(Opencart).xlsx) | Requirement Traceability Matrix and summary report |
+| [`Bug Report(OpenCart).xlsx`](Bug%20Report(OpenCart).xlsx) | Defects, reproduction steps, severity and priority |
+
+## 🚀 How to Use
+
+1. Start with the **FRS** to understand the expected functionality.
+2. Review the **Test Plan** for scope and testing approach.
+3. Open `OpenCart-Test Scenarios.xlsx` to identify modules and scenario coverage.
+4. Use `Test cases (Open Cart ).xlsx` for detailed execution steps.
+5. Record or review outcomes in `Test Execution (Open Cart ).xlsx`.
+6. Cross-check requirement coverage through `RTM (Opencart).xlsx`.
+7. Refer to `Bug Report(OpenCart).xlsx` for known issues and defect evidence.
+
+## 📁 Testing Workflow
+
+```text
+Requirements (FRS)
+        │
+        ▼
+Test Scenarios
+        │
+        ▼
+Detailed Test Cases
+        │
+        ▼
+Test Execution
+        ├── Pass
+        ├── Fail ──> Defect Report
+        └── Blocked
+        │
+        ▼
+Requirement Traceability Matrix
+```
+
+## 🧪 Execution Summary
+
+- **Passed:** Core account, checkout and storefront workflows are the strongest areas.
+- **Failed:** Defects require investigation and retesting after fixes.
+- **Blocked:** Some scenarios could not be completed because of environment, dependency or feature limitations.
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+- Add missing or edge-case test scenarios.
+- Update test steps and test data when behavior changes.
+- Log defects with clear reproduction steps and evidence.
+- Keep RTM mappings synchronized with test updates.
+
+For new defects, include:
+
+- Defect ID and concise summary
+- Preconditions and environment details
+- Step-by-step reproduction
+- Expected and actual results
+- Severity and priority
+- Screenshots or supporting evidence
+
+## 👤 Author
+
+Created and maintained by **[SPRANAV0](https://github.com/SPRANAV0)**.
+
+<div align="center">
+
+**If this repository helped with your QA preparation or learning, consider giving it a ⭐**
+
+</div>
